@@ -9,11 +9,26 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@svgr/core": "^8.1.0",
+    "@svgr/plugin-jsx": "^8.1.0",
+    "@svgr/plugin-prettier": "^8.1.0",
+    "@svgr/plugin-svgo": "^8.1.0",
+    "@vercel/analytics": "^2.0.1",
+    "clsx": "^2.1.1",
+    "color-name": "1.1.4",
+    "lucide-react": "^1.21.0",
+    "motion": "^12.40.0",
     "next": "16.2.9",
+    "prettier": "^3.8.4",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-dropzone": "^15.0.0",
+    "tailwind-merge": "^3.6.0",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@babel/core": "7.29.7",
+    "@babel/preset-typescript": "7.28.5",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
